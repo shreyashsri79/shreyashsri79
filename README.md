@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=00ADD8&center=true&vCenter=true&width=560&lines=spec+first%2C+code+second;reading+the+byte+path+since+2024;15+Mb%2Fs+was+not+good+enough" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=00ADD8&center=true&vCenter=true&width=560&lines=spec+first%2C+code+second;technology+exists+for+all;following+the+tethics+code+of+conduct;hehe" alt="typing" />
 
 </div>
 
