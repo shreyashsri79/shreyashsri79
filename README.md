@@ -47,7 +47,7 @@
 </p>
 
 <details>
-<summary><img src="assets/panels/vinyl.svg" width="32%" alt="Show the vinyl animation"></summary>
+<summary><picture><img src="assets/panels/vinyl.svg" width="32%" alt="Show the vinyl animation"></picture></summary>
 
 <img src="assets/profile/07-vinyl-player.svg" width="100%" alt="Shreyash Neeraj — Systems and networks at VIT Bhopal. Tracks include AQoSE and OpenAir.">
 
