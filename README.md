@@ -1,47 +1,26 @@
 <img src="assets/names/shreyashsri79-login.svg" width="70%" alt="shreyashsri79 login — Terminal typing">
 <img src="https://raw.githubusercontent.com/shreyashsri79/shreyashsri79/profile-art/fx2-dark.svg" width="100%" alt="My GitHub contributions stacking into weekly candlesticks in dark mode">
+<img src="assets/profile/04-retro-desktop.svg" width="100%" alt="Shreyash Neeraj — CSE at VIT Bhopal and 2026 FOSSEE fellow. I work on queues, packets and backend bottlenecks.">
+<img src="assets/profile/09-rust-editor.svg" width="100%" alt="Shreyash Neeraj — VIT Bhopal CSE. Systems and networks. Projects include AQoSE and OpenAir.">
 
 <!-- profile-cards:start -->
 
-**01 · Neofetch**
 
-<img src="assets/profile/01-neofetch.svg" width="100%" alt="Shreyash Neeraj — B.Tech CSE at VIT Bhopal. Building AQoSE with Rust, Go, Python and Java in my toolkit.">
 
-**02 · Network globe**
 
-<img src="assets/profile/02-network-globe.svg" width="100%" alt="Shreyash Neeraj — CSE at VIT Bhopal. I build network tools including AQoSE and OpenAir.">
 
-**03 · Boarding pass**
 
-<img src="assets/profile/03-boarding-pass.svg" width="100%" alt="Shreyash Neeraj — Systems and networks, B.Tech CSE at VIT Bhopal, expected graduation October 2028. Project AQoSE.">
 
-**04 · Retro desktop**
-
-<img src="assets/profile/04-retro-desktop.svg" width="100%" alt="Shreyash Neeraj — CSE at VIT Bhopal and 2026 FOSSEE fellow. I work on queues, packets and backend bottlenecks.">
-
-**05 · Holographic ID**
-
-<img src="assets/profile/05-holographic-id.svg" width="100%" alt="Shreyash Neeraj — Systems and networks at VIT Bhopal. Rust and Go. @shreyashsri79.">
-
-**06 · Protocol blueprint**
-
-<img src="assets/profile/06-protocol-blueprint.svg" width="100%" alt="Shreyash Neeraj — I build traffic controllers and peer-to-peer tools. AQoSE and OpenAir. VIT Bhopal CSE, 2028 expected.">
 
 **07 · Vinyl player**
 
 <img src="assets/profile/07-vinyl-player.svg" width="100%" alt="Shreyash Neeraj — Systems and networks at VIT Bhopal. Tracks include AQoSE and OpenAir.">
 
-**08 · Oscilloscope**
 
-<img src="assets/profile/08-oscilloscope.svg" width="100%" alt="Shreyash Neeraj — I measure what happens when queues fill up. AQoSE and Linux CAKE.">
 
-**09 · Rust editor**
 
-<img src="assets/profile/09-rust-editor.svg" width="100%" alt="Shreyash Neeraj — VIT Bhopal CSE. Systems and networks. Projects include AQoSE and OpenAir.">
 
-**10 · Editorial**
 
-<img src="assets/profile/10-editorial.svg" width="100%" alt="Shreyash Neeraj — CSE at VIT Bhopal. Systems, networks and the occasional stubborn lock. Rust and Go.">
 
 <!-- profile-cards:end -->
 
