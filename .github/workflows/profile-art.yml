@@ -1,0 +1,87 @@
+name: Profile animations
+
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/profile-art.yml]
+  schedule:
+    - cron: '23 2 * * *'
+  workflow_dispatch:
+
+concurrency: profile-art
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Draw FX2 in dark mode
+        uses: Sur1ive/contribution-fx@0c7303e3949901701337755cacef30ba2674130b
+        with:
+          outputs: art/fx2-dark.svg?theme=fx2&mode=dark
+
+      - uses: actions/setup-go@v6
+        with:
+          go-version: stable
+          cache: false
+      - name: Draw the neon skyline
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: go run github.com/pinkpixel-dev/skyline@3542b1abda4e0ba444cc896114c2ef9aabe2f17b -theme neon -svg art/skyline.svg "$GITHUB_REPOSITORY_OWNER"
+
+      - name: Render Space Shooter
+        uses: czl9707/gh-space-shooter@b24c9792454d1a2e0139ccf72840424e1f83c3f2
+        with:
+          github-token: ${{ github.token }}
+          output-path: art/space-shooter.gif
+          no-commit: 'true'
+          fps: '24'
+
+      - name: Check generated images
+        run: |
+          python3 - <<'PY'
+          from xml.etree import ElementTree
+          from PIL import Image
+          for name in ('fx2-dark', 'skyline'):
+              assert ElementTree.parse(f'art/{name}.svg').getroot().tag.endswith('svg')
+          with Image.open('art/space-shooter.gif') as image:
+              assert image.format == 'GIF' and image.n_frames > 1
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: profile-art
+          path: art/
+          retention-days: 1
+
+  publish:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: profile-art
+          path: art
+      - name: Publish images on their own branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh auth setup-git
+          git init -b profile-art published
+          cd published
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          if git ls-remote --exit-code origin refs/heads/profile-art; then
+            git fetch --depth=1 origin profile-art
+            git merge --ff-only FETCH_HEAD
+          fi
+          cp ../art/{fx2-dark.svg,space-shooter.gif,skyline.svg} .
+          git add fx2-dark.svg space-shooter.gif skyline.svg
+          git diff --cached --quiet && exit 0
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Refresh profile animations'
+          git push origin HEAD:profile-art
