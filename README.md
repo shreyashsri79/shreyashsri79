@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/shreyashsri79/shreyashsri79/profile-art/fx2-dark.svg" width="100%" alt="My GitHub contributions stacking into weekly candlesticks in dark mode">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/sketchbook-dark.svg">
   <img src="assets/sketchbook-light.svg" alt="Shreyash Neeraj — systems, networks, and a suspicious cat. Spec first. Measure. Cross out. Repeat." width="100%">
@@ -37,9 +39,7 @@ Led eSim on Cloud's schematic-editor migration from mxGraph to **React + SVG**, 
 Linux, TCP/UDP, QUIC, PostgreSQL, Redis, Docker, React, and Django.<br>
 Specs, benchmarks, tests, and the occasional red pen.
 
-### 05 / one year, three ways
-
-<img src="https://raw.githubusercontent.com/shreyashsri79/shreyashsri79/profile-art/fx2-dark.svg" width="100%" alt="My GitHub contributions stacking into weekly candlesticks in dark mode">
+### 05 / one year, two more ways
 
 <img src="https://raw.githubusercontent.com/shreyashsri79/shreyashsri79/profile-art/space-shooter.gif" width="100%" alt="A spaceship clearing my contribution grid one block at a time">
 
