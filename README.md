@@ -4,9 +4,11 @@
 
 [Portfolio](https://portfolio-tech-nu.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/shreyashneeraj) · [Email](mailto:shreyashn.dev@gmail.com)
 
-<img src="assets/profile/profile-rs.svg" width="100%" alt="Shreyash Neeraj. B.Tech in Computer Science and Engineering at VIT Bhopal, graduating October 2028 (expected). Hobbies include cooking and mythology.">
+<img src="assets/profile/toolbox.svg" width="100%" alt="Rust, Go, Python, Java and Kotlin. Linux, TCP, UDP and QUIC. Django, Node.js, PostgreSQL and Redis. Docker, JUnit, pytest and Jest. Unrelated but cool: Cooking.">
 
 I like following a packet from one machine to another and finding out where the time went. Once, a single lock was quietly turning parallel file writes into a queue. I write the spec first, measure what happens, and keep the wrong turns in the decision log.
+
+For interfaces I use TypeScript, React and React Native. For performance work I start with a repeatable benchmark, then trace the bottleneck.
 
 ### Experience
 
@@ -40,16 +42,6 @@ On the same 5 GHz Wi-Fi link, eight connections beat one by **1.5% to 34.9%** ac
 
 - **Checkstyle** · I fixed a [false positive for fields in compact Java source files](https://github.com/checkstyle/checkstyle/pull/22492) and added [regression tests for a syntax tree check](https://github.com/checkstyle/checkstyle/pull/22299).
 - **Wildbook** · I built a [taxonomy editor for wildlife researchers](https://github.com/WildMeOrg/Wildbook/pull/1739), fixed [incorrect sighting details](https://github.com/WildMeOrg/Wildbook/pull/1736), and corrected [who could see researcher comments](https://github.com/WildMeOrg/Wildbook/pull/1756).
-
-### Tools I use
-
-<img src="assets/profile/skills-rs.svg" width="100%" alt="Rust, Go, Python, Java and Kotlin. Linux, TCP, UDP and QUIC. Django, Node.js, PostgreSQL and Redis. Docker, JUnit, pytest and Jest.">
-
-For interfaces I use TypeScript, React and React Native. For performance work I start with a repeatable benchmark, then trace the bottleneck.
-
-### After hours
-
-Outside of code, I’m into cooking and mythology.
 
 <details>
 <summary>See the vinyl animation</summary>
