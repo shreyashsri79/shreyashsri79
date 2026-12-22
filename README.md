@@ -1,10 +1,5 @@
 <img src="https://raw.githubusercontent.com/shreyashsri79/shreyashsri79/profile-art/fx2-dark.svg" width="100%" alt="My GitHub contributions stacking into weekly candlesticks in dark mode">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sketchbook-dark.svg">
-  <img src="assets/sketchbook-light.svg" alt="Shreyash Neeraj — systems, networks, and a suspicious cat. Spec first. Measure. Cross out. Repeat." width="100%">
-</picture>
-
 [the portfolio ↗](https://portfolio-tech-nu.vercel.app/) · [write to me](mailto:shreyashn.dev@gmail.com)
 
 I like the layer most people never look at: packets, queues, backend bottlenecks, and the one lock quietly undoing all your parallelism.
@@ -50,5 +45,3 @@ Specs, benchmarks, tests, and the occasional red pen.
 ---
 
 *Because technology should not just exist for those who could afford it.*
-
-<sub>The cat came from the portfolio. It has reviewed none of this.</sub>
