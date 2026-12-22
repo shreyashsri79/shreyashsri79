@@ -1,4 +1,4 @@
-<img src="assets/names/06-terminal-typing.svg" width="100%" alt="shreyashsri79 login — Terminal typing">
+<img src="assets/names/shreyashsri79-login.svg" width="100%" alt="shreyashsri79 login — Terminal typing">
 <img src="https://raw.githubusercontent.com/shreyashsri79/shreyashsri79/profile-art/fx2-dark.svg" width="100%" alt="My GitHub contributions stacking into weekly candlesticks in dark mode">
 
 <!-- name-gallery:start -->
