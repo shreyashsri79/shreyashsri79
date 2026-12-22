@@ -8,7 +8,7 @@
 
 <p>
 <picture><source media="(max-width: 940px)" srcset="assets/compact/skills.svg" width="100%"><img src="assets/compact/skills.svg" width="49.6%" alt="Rust, Go, Python, Java, Kotlin. Linux, TCP, UDP, QUIC. Django, Node.js, Postgres, Redis. TypeScript, React, React Native. Docker, JUnit, pytest, Jest. Unrelated but cool: Cooking."></picture>
-<picture><source media="(max-width: 940px)" srcset="assets/compact/notes.svg" width="100%"><img src="assets/compact/notes.svg" width="49.6%" alt="I once traced a slow transfer to a lock that made parallel file writes wait in line. I like following a packet until I can explain where the time went. I write the spec first, benchmark the code and keep the wrong turns in my decision log."></picture>
+<picture><source media="(max-width: 940px)" srcset="assets/compact/notes.svg?v=2" width="100%"><img src="assets/compact/notes.svg?v=2" width="49.6%" alt="A video call shouldn’t freeze because someone in the next room is uploading a file. I want to fix that on the connection people already pay for. I write down what I expect, measure what happens, and keep the results that prove me wrong."></picture>
 </p>
 
 <picture><source media="(max-width: 940px)" srcset="assets/compact/experience-small.svg"><img src="assets/compact/experience.svg" width="100%" alt="Experience"></picture><br>
