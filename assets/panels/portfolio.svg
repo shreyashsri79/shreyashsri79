@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="283" height="68" viewBox="0 0 283 68" role="img" aria-label="Portfolio">
+<title>Portfolio</title>
+<style>@keyframes wave{to{stroke-dashoffset:-116}}@keyframes lift{50%{transform:translateY(-5px)}}@keyframes flash{50%{opacity:.36}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="0" width="283" height="68" rx="12" fill="#bcb0fc" />
+<g transform="translate(21 17)" ><path d="M0 3H32V29H0ZM0 11H32M5 7H8M11 7H14M8 16L13 20L8 24M17 24H25" stroke="#241e43" stroke-width="2.5" fill="none" /></g><text x="70" y="44" font-size="27" fill="#241e43" font-family="Arial, sans-serif" text-anchor="start" font-weight="700" letter-spacing="0" >Portfolio</text><path d="M244 42l17 -17m-16 0h16v16" stroke="#241e43" stroke-width="3" fill="none" stroke-linejoin="round"/>
+</svg>

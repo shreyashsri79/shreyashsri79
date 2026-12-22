@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="151" viewBox="0 0 640 151" role="img" aria-label="Checkstyle #22299. Added regression tests for a Java syntax tree check.">
+<title>Checkstyle #22299. Added regression tests for a Java syntax tree check.</title>
+<style>@keyframes wave{to{stroke-dashoffset:-116}}@keyframes lift{50%{transform:translateY(-5px)}}@keyframes flash{50%{opacity:.36}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="0" width="640" height="151" rx="12" fill="#22232f" />
+<text x="25" y="41" font-size="24" fill="#bcb0fc" font-family="monospace" text-anchor="start" font-weight="600" letter-spacing="0" >Checkstyle  #22299</text><path d="M581 39l17 -17m-16 0h16v16" stroke="#bcb0fc" stroke-width="3" fill="none" stroke-linejoin="round"/><text x="25" y="86" font-size="27" fill="#f5f7fc" font-family="Arial, sans-serif" text-anchor="start" font-weight="400" letter-spacing="0" >Added regression tests for a Java syntax tree</text><text x="25" y="123" font-size="27" fill="#f5f7fc" font-family="Arial, sans-serif" text-anchor="start" font-weight="400" letter-spacing="0" >check.</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="283" height="57" viewBox="0 0 283 57" role="img" aria-label="Wire routing #11">
+<title>Wire routing #11</title>
+<style>@keyframes wave{to{stroke-dashoffset:-116}}@keyframes lift{50%{transform:translateY(-5px)}}@keyframes flash{50%{opacity:.36}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="0" width="283" height="57" rx="12" fill="#22232f" />
+<text x="18" y="37" font-size="21" fill="#bcb0fc" font-family="monospace" text-anchor="start" font-weight="600" letter-spacing="0" >Wire routing #11</text><path d="M246 37l17 -17m-16 0h16v16" stroke="#bcb0fc" stroke-width="3" fill="none" stroke-linejoin="round"/>
+</svg>

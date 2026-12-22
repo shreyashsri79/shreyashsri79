@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="57" viewBox="0 0 256 57" role="img" aria-label="Show the vinyl animation">
+<title>Show the vinyl animation</title>
+<style>@keyframes wave{to{stroke-dashoffset:-116}}@keyframes lift{50%{transform:translateY(-5px)}}@keyframes flash{50%{opacity:.36}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="0" width="256" height="57" rx="12" fill="#22232f" />
+<circle cx="33" cy="28" r="18" fill="#11131c" /><circle cx="33" cy="28" r="8" fill="#ffb59d" /><circle cx="33" cy="28" r="3" fill="#22232f" /><text x="64" y="36" font-size="22" fill="#ffb59d" font-family="monospace" text-anchor="start" font-weight="600" letter-spacing="0" >Vinyl player</text>
+</svg>

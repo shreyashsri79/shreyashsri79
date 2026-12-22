@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="62" viewBox="0 0 900 62" role="img" aria-label="Projects">
+<title>Projects</title>
+<style>@keyframes wave{to{stroke-dashoffset:-116}}@keyframes lift{50%{transform:translateY(-5px)}}@keyframes flash{50%{opacity:.36}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="0" width="900" height="62" rx="12" fill="#80ebc8" />
+<g transform="translate(21 14)" ><path d="M0 7V0H16L21 6H42V32H0Z" stroke="#241e43" stroke-width="2" fill="#ffac47" /><path d="M0 11H42V32H0Z" stroke="#241e43" stroke-width="2" fill="#ffd465" /><path d="M4 15H38" stroke="#fff8ea" stroke-width="2" fill="none" /></g><text x="81" y="41" font-size="28" fill="#241e43" font-family="monospace" text-anchor="start" font-weight="700" letter-spacing="0" >Projects</text><text x="874" y="40" font-size="21" fill="#241e43" font-family="monospace" text-anchor="end" font-weight="400" letter-spacing="0" >03 repositories</text>
+</svg>

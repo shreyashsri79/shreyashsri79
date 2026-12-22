@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="60" viewBox="0 0 900 60" role="img" aria-label="Interfaces with TypeScript, React and React Native.">
+<title>Interfaces with TypeScript, React and React Native.</title>
+<style>@keyframes wave{to{stroke-dashoffset:-116}}@keyframes lift{50%{transform:translateY(-5px)}}@keyframes flash{50%{opacity:.36}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="0" width="900" height="60" rx="12" fill="#22232f" />
+<text x="28" y="39" font-size="23" fill="#ff9aae" font-family="monospace" text-anchor="start" font-weight="600" letter-spacing="0" >Interfaces</text><text x="216" y="39" font-size="23" fill="#b3efa7" font-family="monospace" text-anchor="start" font-weight="400" letter-spacing="0" >TypeScript, React, React Native</text>
+</svg>

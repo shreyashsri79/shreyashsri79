@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="98" viewBox="0 0 900 98" role="img" aria-label="Checkstyle #22299. Added regression tests for a Java syntax tree check.">
+<title>Checkstyle #22299. Added regression tests for a Java syntax tree check.</title>
+<style>@keyframes wave{to{stroke-dashoffset:-116}}@keyframes lift{50%{transform:translateY(-5px)}}@keyframes flash{50%{opacity:.36}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="0" width="900" height="98" rx="12" fill="#22232f" />
+<g transform="translate(32 31)" ><path d="M0 0V24Q0 31 10 31H23M1 4L24 26" stroke="#bcb0fc" stroke-width="3" fill="none" /><circle cx="0" cy="0" r="5" fill="#22232f" stroke="#bcb0fc" stroke-width="3"/><circle cx="25" cy="31" r="5" fill="#22232f" stroke="#bcb0fc" stroke-width="3"/></g><text x="86" y="36" font-size="22" fill="#bcb0fc" font-family="monospace" text-anchor="start" font-weight="600" letter-spacing="0" >Checkstyle  #22299</text><text x="85" y="74" font-size="26" fill="#f5f7fc" font-family="Arial, sans-serif" text-anchor="start" font-weight="400" letter-spacing="0" >Added regression tests for a Java syntax tree check.</text><path d="M850 55l17 -17m-16 0h16v16" stroke="#bcb0fc" stroke-width="3" fill="none" stroke-linejoin="round"/>
+</svg>
