@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="696" height="52" viewBox="0 0 696 52" role="img" aria-label="Because technology should not just exist for those who could afford it.">
+<title>Because technology should not just exist for those who could afford it.</title>
+<style>@keyframes wave{to{stroke-dashoffset:-116}}@keyframes lift{50%{transform:translateY(-5px)}}@keyframes flash{50%{opacity:.36}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="0" width="696" height="52" rx="9" fill="#bcb0fc" />
+<text x="17" y="32" font-size="20" fill="#241e43" font-family="monospace" text-anchor="start" font-weight="400" letter-spacing="0" >❯</text><text x="45" y="32" font-size="17" fill="#241e43" font-family="Arial, sans-serif" text-anchor="start" font-weight="600" letter-spacing="0" >Because technology should not just exist for those who could afford it.</text><rect x="654" y="17" width="8" height="19" rx="0" fill="#241e43" style="animation:flash 2s infinite"/>
+</svg>

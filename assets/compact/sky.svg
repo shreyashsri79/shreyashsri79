@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="34" viewBox="0 0 106 34" role="img" aria-label="Skyline">
+<title>Skyline</title>
+<style>@keyframes wave{to{stroke-dashoffset:-116}}@keyframes lift{50%{transform:translateY(-5px)}}@keyframes flash{50%{opacity:.36}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="0" width="106" height="34" rx="9" fill="#161723" />
+<text x="47" y="22" font-size="14" fill="#c3c3d9" font-family="Arial, sans-serif" text-anchor="middle" font-weight="600" letter-spacing="0" >Skyline</text><g transform="translate(91 12) scale(.5)" ><path d="M0 17l17 -17m-16 0h16v16" stroke="#c3c3d9" stroke-width="3" fill="none" stroke-linejoin="round"/></g>
+</svg>

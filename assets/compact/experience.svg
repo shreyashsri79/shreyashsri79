@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="696" height="36" viewBox="0 0 696 36" role="img" aria-label="Experience">
+<title>Experience</title>
+<style>@keyframes wave{to{stroke-dashoffset:-116}}@keyframes lift{50%{transform:translateY(-5px)}}@keyframes flash{50%{opacity:.36}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="0" width="696" height="36" rx="9" fill="#bcb0fc" />
+<g transform="translate(12 9) scale(.54)" ><g transform="translate(0 0)" ><path d="M0 7V0H16L21 6H42V32H0Z" stroke="#241e43" stroke-width="2" fill="#ffac47" /><path d="M0 11H42V32H0Z" stroke="#241e43" stroke-width="2" fill="#ffd465" /><path d="M4 15H38" stroke="#fff8ea" stroke-width="2" fill="none" /></g></g><text x="46" y="24" font-size="17" fill="#241e43" font-family="monospace" text-anchor="start" font-weight="700" letter-spacing="0" >Experience</text><text x="680" y="23" font-size="13" fill="#241e43" font-family="monospace" text-anchor="end" font-weight="500" letter-spacing="0" >02 roles</text>
+</svg>
