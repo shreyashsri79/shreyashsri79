@@ -37,6 +37,16 @@ Led eSim on Cloud's schematic-editor migration from mxGraph to **React + SVG**, 
 Linux, TCP/UDP, QUIC, PostgreSQL, Redis, Docker, React, and Django.<br>
 Specs, benchmarks, tests, and the occasional red pen.
 
+### 05 / one year, three ways
+
+<img src="https://raw.githubusercontent.com/shreyashsri79/shreyashsri79/profile-art/fx2-dark.svg" width="100%" alt="My GitHub contributions stacking into weekly candlesticks in dark mode">
+
+<img src="https://raw.githubusercontent.com/shreyashsri79/shreyashsri79/profile-art/space-shooter.gif" width="100%" alt="A spaceship clearing my contribution grid one block at a time">
+
+<img src="https://raw.githubusercontent.com/shreyashsri79/shreyashsri79/profile-art/skyline.svg" width="100%" alt="My contribution history as a neon skyline, with one building per week">
+
+<sub>[FX2](https://github.com/Sur1ive/contribution-fx) · [Space Shooter](https://github.com/czl9707/gh-space-shooter) · [Skyline](https://github.com/pinkpixel-dev/skyline)</sub>
+
 ---
 
 *Because technology should not just exist for those who could afford it.*
