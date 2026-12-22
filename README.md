@@ -1,5 +1,49 @@
 <img src="https://raw.githubusercontent.com/shreyashsri79/shreyashsri79/profile-art/fx2-dark.svg" width="100%" alt="My GitHub contributions stacking into weekly candlesticks in dark mode">
 
+<!-- name-gallery:start -->
+
+**01 · Packet reassembly**
+
+<img src="assets/names/01-packet-reassembly.svg" width="100%" alt="Shreyash Neeraj — Packet reassembly">
+
+**02 · Split-flap departures**
+
+<img src="assets/names/02-split-flap-departures.svg" width="100%" alt="Shreyash Neeraj — Split-flap departures">
+
+**03 · Chrome glitch**
+
+<img src="assets/names/03-chrome-glitch.svg" width="100%" alt="Shreyash Neeraj — Chrome glitch">
+
+**04 · Blueprint**
+
+<img src="assets/names/04-blueprint.svg" width="100%" alt="Shreyash Neeraj — Blueprint">
+
+**05 · Matrix scramble**
+
+<img src="assets/names/05-matrix-scramble.svg" width="100%" alt="Shreyash Neeraj — Matrix scramble">
+
+**06 · Terminal typing**
+
+<img src="assets/names/06-terminal-typing.svg" width="100%" alt="Shreyash Neeraj — Terminal typing">
+
+**07 · ASCII galaxy**
+
+<img src="assets/names/07-ascii-galaxy.svg" width="100%" alt="Shreyash Neeraj — ASCII galaxy">
+
+**08 · Gold signature**
+
+<img src="assets/names/08-gold-signature.svg" width="100%" alt="Shreyash Neeraj — Gold signature">
+
+**09 · Gradient wave**
+
+<img src="assets/names/09-gradient-wave.svg" width="100%" alt="Shreyash Neeraj — Gradient wave">
+
+**10 · Echo tunnel**
+
+<img src="assets/names/10-echo-tunnel.svg" width="100%" alt="Shreyash Neeraj — Echo tunnel">
+
+<!-- name-gallery:end -->
+
 [the portfolio ↗](https://portfolio-tech-nu.vercel.app/) · [write to me](mailto:shreyashn.dev@gmail.com)
 
 I like the layer most people never look at: packets, queues, backend bottlenecks, and the one lock quietly undoing all your parallelism.
