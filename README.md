@@ -33,33 +33,15 @@
 <a href="https://github.com/shreyashsri79/OpenAir"><picture><source media="(max-width: 740px)" srcset="assets/compact/openair-small.svg"><img src="assets/compact/openair.svg" alt="OpenAir · Go · Kotlin · QUIC. I built resumable file transfers and shared folders for paired devices. They remember each other’s identities and exchange files directly over QUIC."></picture></a>
 </p>
 
-<p align="center">
-<picture><source media="(max-width: 740px)" srcset="assets/compact/contributions-small.svg"><img src="assets/compact/contributions.svg" alt="Open source"></picture><br>
-<a href="https://github.com/checkstyle/checkstyle/pull/22492"><img src="assets/compact/pr-22492.svg" alt="Checkstyle #22492. Fixed a false positive for fields in compact Java source files."></a>
-<a href="https://github.com/checkstyle/checkstyle/pull/22299"><img src="assets/compact/pr-22299.svg" alt="Checkstyle #22299. Added regression tests for a Java syntax tree check."></a><br>
-<a href="https://github.com/WildMeOrg/Wildbook/pull/1739"><img src="assets/compact/pr-1739.svg" alt="Wildbook #1739. Built a taxonomy editor for wildlife researchers."></a>
-<a href="https://github.com/WildMeOrg/Wildbook/pull/1736"><img src="assets/compact/pr-1736.svg" alt="Wildbook #1736. Fixed incorrect details for animals seen together."></a><br>
-<a href="https://github.com/WildMeOrg/Wildbook/pull/1756"><picture><source media="(max-width: 740px)" srcset="assets/compact/pr-1756-small.svg"><img src="assets/compact/pr-1756.svg" alt="Wildbook #1756. Corrected who could read researcher comments."></picture></a>
-</p>
 
-<details>
-<summary><picture><img src="assets/panels/vinyl.svg" width="160" alt="Show the vinyl animation"></picture></summary>
 
-<img src="assets/profile/07-vinyl-player.svg" width="696" alt="Shreyash Neeraj — Systems and networks at VIT Bhopal. Tracks include AQoSE and OpenAir.">
-
-</details>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/shreyashsri79/shreyashsri79/profile-art/space-shooter.gif" width="696" alt="A spaceship clearing my contribution grid one block at a time"><br>
 <img src="https://raw.githubusercontent.com/shreyashsri79/shreyashsri79/profile-art/skyline.svg" width="696" alt="My contribution history as a neon skyline, with one building per week">
 </p>
 
-<p align="center">
-<a href="https://github.com/Sur1ive/contribution-fx"><img src="assets/compact/fx2.svg" alt="FX2"></a>
-<a href="https://github.com/czl9707/gh-space-shooter"><img src="assets/compact/space.svg" alt="Space Shooter"></a>
-<a href="https://github.com/pinkpixel-dev/skyline"><img src="assets/compact/sky.svg" alt="Skyline"></a>
-</p>
 
 <p align="center">
 <picture><source media="(max-width: 740px)" srcset="assets/compact/quote-small.svg"><img src="assets/compact/quote.svg" alt="Because technology should not just exist for those who could afford it."></picture>
 </p>
+<img src="https://raw.githubusercontent.com/shreyashsri79/shreyashsri79/profile-art/space-shooter.gif" width="696" alt="A spaceship clearing my contribution grid one block at a time"><br>
